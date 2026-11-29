@@ -39,20 +39,10 @@
                     "size": "11938273282",
                     "download": "3743967856"
                 },
-                "legacy-v6.0.0": {
-                    "gid": "4376981082077672751",
-                    "size": "2130157052",
-                    "download": "627444112"
-                },
-                "public-playtest": {
-                    "gid": "7590134165699065270",
-                    "size": "11567985834",
-                    "download": "3512609424"
-                },
-                "rollback": {
-                    "gid": "4787558778717918998",
-                    "size": "11873734574",
-                    "download": "3717971952"
+                "nightly": {
+                    "gid": "5893988264369422966",
+                    "size": "11938282358",
+                    "download": "3743969904"
                 }
             },
             "depotfromapp": "1280"
@@ -65,25 +55,10 @@
                     "size": "2765199918",
                     "download": "1251749776"
                 },
-                "legacy-v6.0.0": {
-                    "gid": "3431600298929727963",
-                    "size": "794647",
-                    "download": "254192"
-                },
-                "public-playtest": {
-                    "gid": "5013978162748144251",
-                    "size": "2668499947",
-                    "download": "1212226064"
-                },
-                "rollback": {
-                    "gid": "3096497423954710094",
-                    "size": "2755923157",
-                    "download": "1249420256"
-                },
-                "v12.1.7-chinese-localization": {
-                    "gid": "7954859441938425593",
-                    "size": "2745068329",
-                    "download": "1235351328"
+                "nightly": {
+                    "gid": "8300469840199743883",
+                    "size": "2765199208",
+                    "download": "1251749344"
                 }
             }
         },
@@ -93,35 +68,16 @@
                 "timeupdated": "1795873276",
                 "timebuildupdated": "1795873125"
             },
-            "legacy-v6.0.0": {
-                "buildid": "1026294",
-                "description": "v6.0.0",
-                "timeupdated": "1677240195",
-                "timebuildupdated": "1458090486"
-            },
-            "public-playtest": {
-                "buildid": "20992443",
-                "description": "Public playtesting branch",
-                "timeupdated": "1764453352",
-                "timebuildupdated": "1764450083"
-            },
-            "rollback": {
-                "buildid": "25418979",
-                "description": "Rollback to the previous version",
-                "timeupdated": "1789898411",
-                "timebuildupdated": "1789898132"
-            },
-            "v12.1.7-chinese-localization": {
-                "buildid": "21637651",
-                "description": "Simplified Chinese Translation",
-                "timeupdated": "1769336570",
-                "timebuildupdated": "1769336442"
+            "nightly": {
+                "buildid": "27007184",
+                "description": " Nightly build of the master branch",
+                "timeupdated": "1795939436",
+                "timebuildupdated": "1795939436"
             }
-        },
-        "privatebranches": "1"
+        }
     },
     "_missing_token": false,
-    "_change_number": 41596716,
-    "_sha": "dc4f613ab347016f6c0b3fe3b5f9248d903601b1",
-    "_size": 2744
+    "_change_number": 41616513,
+    "_sha": "29675193cfa520d63f502f9b9c0f4de6f8fd77fa",
+    "_size": 1583
 }
